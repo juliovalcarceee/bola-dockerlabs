@@ -1,0 +1,92 @@
+<svg class="rich-terminal" viewBox="0 0 1165 245.2" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-2457388374-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-2457388374-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-2457388374-r1 { fill: #859900;font-weight: bold }
+.terminal-2457388374-r2 { fill: #c5c8c6 }
+.terminal-2457388374-r3 { fill: #2aa198 }
+.terminal-2457388374-r4 { fill: #eee8d5;font-weight: bold }
+.terminal-2457388374-r5 { fill: #93a1a1 }
+.terminal-2457388374-r6 { fill: #586e75 }
+.terminal-2457388374-r7 { fill: #ff5f5f;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-2457388374-clip-terminal">
+      <rect x="0" y="0" width="1145.8" height="194.2" />
+    </clipPath>
+    <clipPath id="terminal-2457388374-line-0">
+    <rect x="0" y="1.5" width="1146.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2457388374-line-1">
+    <rect x="0" y="25.9" width="1146.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2457388374-line-2">
+    <rect x="0" y="50.3" width="1146.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2457388374-line-3">
+    <rect x="0" y="74.7" width="1146.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2457388374-line-4">
+    <rect x="0" y="99.1" width="1146.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2457388374-line-5">
+    <rect x="0" y="123.5" width="1146.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2457388374-line-6">
+    <rect x="0" y="147.9" width="1146.8" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1163" height="243.2" rx="8"/><text class="terminal-2457388374-title" fill="#c5c8c6" text-anchor="middle" x="581" y="27">baluadmin@bola:&#160;~&#160;—&#160;Movimiento&#160;lateral</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-2457388374-clip-terminal)">
+    
+    <g class="terminal-2457388374-matrix">
+    <text class="terminal-2457388374-r1" x="0" y="20" textLength="134.2" clip-path="url(#terminal-2457388374-line-0)">steven@bola</text><text class="terminal-2457388374-r2" x="134.2" y="20" textLength="12.2" clip-path="url(#terminal-2457388374-line-0)">:</text><text class="terminal-2457388374-r3" x="146.4" y="20" textLength="12.2" clip-path="url(#terminal-2457388374-line-0)">~</text><text class="terminal-2457388374-r2" x="158.6" y="20" textLength="24.4" clip-path="url(#terminal-2457388374-line-0)">$&#160;</text><text class="terminal-2457388374-r4" x="183" y="20" textLength="146.4" clip-path="url(#terminal-2457388374-line-0)">su&#160;baluadmin</text><text class="terminal-2457388374-r2" x="1146.8" y="20" textLength="12.2" clip-path="url(#terminal-2457388374-line-0)">
+</text><text class="terminal-2457388374-r5" x="0" y="44.4" textLength="122" clip-path="url(#terminal-2457388374-line-1)">Password:&#160;</text><text class="terminal-2457388374-r6" x="122" y="44.4" textLength="122" clip-path="url(#terminal-2457388374-line-1)">(estrella)</text><text class="terminal-2457388374-r2" x="1146.8" y="44.4" textLength="12.2" clip-path="url(#terminal-2457388374-line-1)">
+</text><text class="terminal-2457388374-r1" x="0" y="68.8" textLength="170.8" clip-path="url(#terminal-2457388374-line-2)">baluadmin@bola</text><text class="terminal-2457388374-r2" x="170.8" y="68.8" textLength="12.2" clip-path="url(#terminal-2457388374-line-2)">:</text><text class="terminal-2457388374-r3" x="183" y="68.8" textLength="12.2" clip-path="url(#terminal-2457388374-line-2)">~</text><text class="terminal-2457388374-r2" x="195.2" y="68.8" textLength="24.4" clip-path="url(#terminal-2457388374-line-2)">$&#160;</text><text class="terminal-2457388374-r4" x="219.6" y="68.8" textLength="24.4" clip-path="url(#terminal-2457388374-line-2)">id</text><text class="terminal-2457388374-r2" x="1146.8" y="68.8" textLength="12.2" clip-path="url(#terminal-2457388374-line-2)">
+</text><text class="terminal-2457388374-r5" x="0" y="93.2" textLength="756.4" clip-path="url(#terminal-2457388374-line-3)">uid=1001(baluadmin)&#160;gid=1001(baluadmin)&#160;groups=1001(baluadmin)</text><text class="terminal-2457388374-r2" x="1146.8" y="93.2" textLength="12.2" clip-path="url(#terminal-2457388374-line-3)">
+</text><text class="terminal-2457388374-r2" x="1146.8" y="117.6" textLength="12.2" clip-path="url(#terminal-2457388374-line-4)">
+</text><text class="terminal-2457388374-r1" x="0" y="142" textLength="170.8" clip-path="url(#terminal-2457388374-line-5)">baluadmin@bola</text><text class="terminal-2457388374-r2" x="170.8" y="142" textLength="12.2" clip-path="url(#terminal-2457388374-line-5)">:</text><text class="terminal-2457388374-r3" x="183" y="142" textLength="12.2" clip-path="url(#terminal-2457388374-line-5)">~</text><text class="terminal-2457388374-r2" x="195.2" y="142" textLength="24.4" clip-path="url(#terminal-2457388374-line-5)">$&#160;</text><text class="terminal-2457388374-r4" x="219.6" y="142" textLength="85.4" clip-path="url(#terminal-2457388374-line-5)">sudo&#160;-l</text><text class="terminal-2457388374-r2" x="1146.8" y="142" textLength="12.2" clip-path="url(#terminal-2457388374-line-5)">
+</text><text class="terminal-2457388374-r5" x="0" y="166.4" textLength="658.8" clip-path="url(#terminal-2457388374-line-6)">User&#160;baluadmin&#160;may&#160;run&#160;the&#160;following&#160;commands&#160;on&#160;bola:</text><text class="terminal-2457388374-r2" x="1146.8" y="166.4" textLength="12.2" clip-path="url(#terminal-2457388374-line-6)">
+</text><text class="terminal-2457388374-r7" x="0" y="190.8" textLength="414.8" clip-path="url(#terminal-2457388374-line-7)">&#160;&#160;&#160;&#160;(ALL)&#160;NOPASSWD:&#160;/usr/bin/unzip</text><text class="terminal-2457388374-r2" x="1146.8" y="190.8" textLength="12.2" clip-path="url(#terminal-2457388374-line-7)">
+</text>
+    </g>
+    </g>
+</svg>
